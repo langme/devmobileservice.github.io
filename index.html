@@ -291,6 +291,8 @@
     .stack-item:hover { border-color: var(--border2); }
     .stack-cat { font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: var(--text-3); margin-bottom: 5px; }
     .stack-val { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--cyan); }
+    .stack-group { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2); margin: 26px 0 10px; }
+    .stack-group:first-child { margin-top: 0; }
 
     /* FOOTER */
     footer { max-width: 960px; margin: 0 auto; padding: 40px 32px 48px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
@@ -310,7 +312,6 @@
 <body>
 
   <section class="hero">
-    <p class="hero-url"><span class="sl">// </span>github.com/langme</p>
     <h1><span class="word-dev">dev</span><span class="word-mobile">mobile</span><span class="word-service">service</span></h1>
     <p class="hero-sub">
       <strong>Développeur mobile senior</strong> · 15 ans d'expérience.<br>
@@ -322,7 +323,6 @@
     </div>
     <div class="hero-contact">
       <a class="contact-chip" href="mailto:dev.mobile.services.iml@gmail.com"><span class="ico">✉</span> dev.mobile.services.iml@gmail.com</a>
-      <a class="contact-chip" href="https://github.com/langme" target="_blank"><span class="ico">◆</span> github.com/langme</a>
     </div>
     <p class="hero-location"><span class="dot-live"></span>Nantes / Vendée, France</p>
   </section>
@@ -342,9 +342,9 @@
 
       <article class="app-card trip">
         <div class="app-header">
-          <img class="app-icon-img" src="assets/trippocket/tp-icon.png" alt="TripPocket" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'app-icon-fallback',textContent:'🗺️'}))">
+          <img class="app-icon-img" src="assets/trippocket/tp-icon.png" alt="Mundovia" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'app-icon-fallback',textContent:'🗺️'}))">
           <div>
-            <div class="app-name">TripPocket</div>
+            <div class="app-name">Mundovia</div>
             <div class="app-tagline">carnet de voyage intelligent</div>
           </div>
           <div class="app-store-meta"><span>Google Play</span><span>Voyage &amp; Local</span></div>
@@ -355,19 +355,19 @@
           la carte se dévoile à chaque pas, avec badges souvenirs à débloquer. Suggestions d'itinéraire par IA et synchro cloud.
         </p>
         <div class="shots">
-          <div class="shot-frame" data-label="assets/trippocket/01.png"><img src="assets/trippocket/01.png" alt="TripPocket 1" loading="lazy" onerror="this.classList.add('broken')"></div>
-          <div class="shot-frame" data-label="assets/trippocket/02.png"><img src="assets/trippocket/02.png" alt="TripPocket 2" loading="lazy" onerror="this.classList.add('broken')"></div>
-          <div class="shot-frame" data-label="assets/trippocket/03.png"><img src="assets/trippocket/03.png" alt="TripPocket 3" loading="lazy" onerror="this.classList.add('broken')"></div>
-          <div class="shot-frame" data-label="assets/trippocket/04.png"><img src="assets/trippocket/04.png" alt="TripPocket 4" loading="lazy" onerror="this.classList.add('broken')"></div>
+          <div class="shot-frame" data-label="assets/trippocket/01.png"><img src="assets/trippocket/01.png" alt="Mundovia 1" loading="lazy" onerror="this.classList.add('broken')"></div>
+          <div class="shot-frame" data-label="assets/trippocket/02.png"><img src="assets/trippocket/02.png" alt="Mundovia 2" loading="lazy" onerror="this.classList.add('broken')"></div>
+          <div class="shot-frame" data-label="assets/trippocket/03.png"><img src="assets/trippocket/03.png" alt="Mundovia 3" loading="lazy" onerror="this.classList.add('broken')"></div>
+          <div class="shot-frame" data-label="assets/trippocket/04.png"><img src="assets/trippocket/04.png" alt="Mundovia 4" loading="lazy" onerror="this.classList.add('broken')"></div>
         </div>
         <div class="features">
           <span class="feature">Scan OCR billets</span><span class="feature">Mode exploration</span><span class="feature">Suivi budget</span>
-          <span class="feature">Planif IA</span><span class="feature">Sync cloud</span><span class="feature">Flutter · KMP</span>
+          <span class="feature">Planif IA</span><span class="feature">Sync cloud</span><span class="feature">Kotlin Multiplatform · Compose</span>
         </div>
         <div class="app-footer">
           <div class="status"><div class="status-dot active"></div>Disponible sur Google Play</div>
           <div class="app-links">
-            <a class="link-btn" href="https://trippocket-aeea3.web.app/" target="_blank">Site ↗</a>
+            <a class="link-btn" href="https://mundovia.app/" target="_blank">Site ↗</a>
             <a class="link-btn primary" href="https://play.google.com/store/apps/details?id=com.devmobileservices.trippocket.app&hl=en" target="_blank">Play Store ↗</a>
           </div>
         </div>
@@ -436,7 +436,7 @@
           <div class="job-meta">Saint-Denis-la-Chevasse, France</div>
           <span class="job-badge">en parallèle du poste COGELEC</span>
           <ul>
-            <li><strong>TripPocket</strong> — planification de road trip avec OCR, mode exploration et IA (Flutter / Kotlin Multiplatform), publiée sur Google Play</li>
+            <li><strong>Mundovia</strong> — planification de road trip avec OCR, mode exploration et IA (Kotlin Multiplatform / Compose Multiplatform), publiée sur Google Play</li>
             <li><strong>PADEL TOP</strong> — réservation de terrains et communauté padel avec accès vestiaires connectés en BLE (Flutter), publiée sur Google Play</li>
             <li><strong>AcDuo</strong> — gestion des comptes communs d'un couple (Jetpack Compose)</li>
             <li>Conception UX/UI, développement, backend et publication stores en totale autonomie</li>
@@ -522,14 +522,39 @@
   <!-- ===== TAB : STACK ===== -->
   <div class="tab-panel" id="tab-stack">
     <section class="stack-section">
+      <h3 class="stack-group">Android natif &amp; Kotlin Multiplatform</h3>
       <div class="stack-grid">
-        <div class="stack-item"><div class="stack-cat">Framework</div><div class="stack-val">Flutter 3</div></div>
+        <div class="stack-item"><div class="stack-cat">Langages</div><div class="stack-val">Kotlin · Java</div></div>
+        <div class="stack-item"><div class="stack-cat">UI</div><div class="stack-val">Jetpack Compose · M3</div></div>
+        <div class="stack-item"><div class="stack-cat">Multiplateforme</div><div class="stack-val">KMP · Compose MP</div></div>
+        <div class="stack-item"><div class="stack-cat">Architecture</div><div class="stack-val">MVVM · Clean</div></div>
+        <div class="stack-item"><div class="stack-cat">Asynchrone</div><div class="stack-val">Coroutines · Flow</div></div>
+        <div class="stack-item"><div class="stack-cat">Réseau</div><div class="stack-val">Ktor · Serialization</div></div>
+        <div class="stack-item"><div class="stack-cat">Navigation</div><div class="stack-val">Navigation Compose</div></div>
+        <div class="stack-item"><div class="stack-cat">Cartes</div><div class="stack-val">Google Maps · MapLibre</div></div>
+        <div class="stack-item"><div class="stack-cat">Vision</div><div class="stack-val">ML Kit OCR</div></div>
+        <div class="stack-item"><div class="stack-cat">Images</div><div class="stack-val">Coil</div></div>
+        <div class="stack-item"><div class="stack-cat">Stores</div><div class="stack-val">Play Billing · Review</div></div>
+        <div class="stack-item"><div class="stack-cat">Qualité</div><div class="stack-val">Detekt · Crashlytics</div></div>
+      </div>
+      <h3 class="stack-group">Flutter</h3>
+      <div class="stack-grid">
+        <div class="stack-item"><div class="stack-cat">Framework</div><div class="stack-val">Flutter 3 · Dart</div></div>
         <div class="stack-item"><div class="stack-cat">Architecture</div><div class="stack-val">Clean + BLoC</div></div>
-        <div class="stack-item"><div class="stack-cat">Backend</div><div class="stack-val">Supabase</div></div>
-        <div class="stack-item"><div class="stack-cat">Notifications</div><div class="stack-val">Firebase</div></div>
-        <div class="stack-item"><div class="stack-cat">Android natif</div><div class="stack-val">Kotlin + Compose</div></div>
-        <div class="stack-item"><div class="stack-cat">Connectivité</div><div class="stack-val">BLE · SIP</div></div>
-        <div class="stack-item"><div class="stack-cat">Tests</div><div class="stack-val">Appium</div></div>
+        <div class="stack-item"><div class="stack-cat">Cibles</div><div class="stack-val">Android · iOS</div></div>
+        <div class="stack-item"><div class="stack-cat">Connectivité</div><div class="stack-val">BLE</div></div>
+      </div>
+      <h3 class="stack-group">IA</h3>
+      <div class="stack-grid">
+        <div class="stack-item"><div class="stack-cat">Dans les apps</div><div class="stack-val">Claude API · tool use</div></div>
+        <div class="stack-item"><div class="stack-cat">Développement</div><div class="stack-val">Claude Code</div></div>
+      </div>
+      <h3 class="stack-group">Backend, tests &amp; livraison</h3>
+      <div class="stack-grid">
+        <div class="stack-item"><div class="stack-cat">Backend</div><div class="stack-val">Firebase · Supabase</div></div>
+        <div class="stack-item"><div class="stack-cat">Notifications</div><div class="stack-val">Firebase FCM</div></div>
+        <div class="stack-item"><div class="stack-cat">Téléphonie</div><div class="stack-val">SIP</div></div>
+        <div class="stack-item"><div class="stack-cat">Tests</div><div class="stack-val">Appium · Maestro</div></div>
         <div class="stack-item"><div class="stack-cat">CI / CD</div><div class="stack-val">GitLab CI</div></div>
       </div>
     </section>
@@ -537,7 +562,7 @@
 
   <footer>
     <p>© 2026 devmobileservice</p>
-    <p><a href="https://github.com/langme" target="_blank">github.com/langme</a> · Nantes, France</p>
+    <p>Nantes, France</p>
   </footer>
 
   <script>
